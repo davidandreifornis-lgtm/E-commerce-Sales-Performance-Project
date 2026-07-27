@@ -273,7 +273,5 @@ BS Information Technology
 
 Aspiring Data Analyst
 
-GitHub:
-https://github.com/davidandreifornis-lgtm
 
 ---
