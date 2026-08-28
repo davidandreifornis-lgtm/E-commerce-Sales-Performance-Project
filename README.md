@@ -10,8 +10,9 @@ In a real-world scenario, data is never clean. To simulate this, I worked with a
 
 ### 1. Raw Data (The Starting Point)
 The initial dataset was unstructured with several quality issues that would lead to inaccurate reporting if not addressed.
+
 <p align="center">
-  <img src="screenshots/Raw Data.jfif" width="800" alt="Raw Dataset Screenshot">
+  <img src="https://raw.githubusercontent.com/davidandreifornis-lgtm/E-commerce-Sales-Performance-Project/main/Raw%20Data.jfif" width="800" alt="Raw Dataset Screenshot">
 </p>
 
 ---
@@ -21,8 +22,9 @@ I performed an ETL (Extract, Transform, Load) process using **Advanced Excel** t
 
 ### Cleaning Documentation & Logs
 Documentation is key for reproducibility. I tracked every transformation to ensure the data audit trail was clear.
+
 <p align="center">
-  <img src="screenshots/Cleaning Logs.jfif" width="800" alt="Data Cleaning Logs">
+  <img src="https://raw.githubusercontent.com/davidandreifornis-lgtm/E-commerce-Sales-Performance-Project/main/Cleaning%20Logs.jfif" width="800" alt="Data Cleaning Logs">
 </p>
 
 **Key Tasks Performed:**
@@ -33,8 +35,9 @@ Documentation is key for reproducibility. I tracked every transformation to ensu
 
 ### The Cleaned Dataset
 The final output is a high-fidelity dataset ready for high-level Business Intelligence tools.
+
 <p align="center">
-  <img src="screenshots/Cleaned Data.jfif" width="800" alt="Cleaned Dataset Preview">
+  <img src="https://raw.githubusercontent.com/davidandreifornis-lgtm/E-commerce-Sales-Performance-Project/main/Cleaned%20Data.jfif" width="800" alt="Cleaned Dataset Preview">
 </p>
 
 ---
@@ -42,10 +45,8 @@ The final output is a high-fidelity dataset ready for high-level Business Intell
 ## 📈 Interactive Tableau Dashboard
 The final step was translating the cleaned data into a visual story. I built a dashboard focusing on **Executive KPIs** and **Product Performance**.
 
-👉 **[View Interactive Dashboard on Tableau Public](INSERT_YOUR_TABLEAU_LINK_HERE)**
-
 <p align="center">
-  <img src="screenshots/Dashboard.jfif" width="900" alt="Final Tableau Dashboard">
+  <img src="https://raw.githubusercontent.com/davidandreifornis-lgtm/E-commerce-Sales-Performance-Project/main/Dashboard.jfif" width="900" alt="Final Tableau Dashboard">
 </p>
 
 ### Dashboard Architecture:
@@ -71,5 +72,4 @@ The final step was translating the cleaned data into a visual story. I built a d
 
 ## 👨‍💻 Author
 **David Andrei Fornis**  
-*BS Information Technology*  
-[LinkedIn](YOUR_LINKEDIN_URL_HERE)
+*BS Information Technology*
